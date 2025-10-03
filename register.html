@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix klon - Registrace</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Font Awesome pro ikony -->
+    <script
+      src="https://kit.fontawesome.com/af21f356a0.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body class="bg-register">
+    <!-- Hlavička -->
+    <header class="header">
+      <a href="index.html" class="logo" aria-label="Netflix – úvodní strana">
+        <img src="img/netflix-logo.png" alt="Netflix logo" />
+      </a>
+      <nav>
+        <a href="index.html" class="btn">Úvodní strana</a>
+      </nav>
+    </header>
+
+    <!-- formuláš -->
+    <section class="register">
+      <form id="registerForm">
+        <input type="text" placeholder="Křestní jméno" required />
+        <input type="text" placeholder="Příjmení" required />
+        <input type="email" placeholder="Přihlašovací email" required />
+        <input
+          type="password"
+          id="password"
+          placeholder="Vaše heslo"
+          required
+        />
+        <input
+          type="password"
+          id="passwordConfirm"
+          placeholder="Heslo znovu"
+          required
+        />
+        <button type="submit" class="btn">Odeslat</button>
+      </form>
+    </section>
+
+    <!-- Tlačítko nahoru -->
+    <button id="scrollTopBtn" title="Nahoru">
+      <i class="fa-regular fa-circle-up"></i>
+    </button>
+
+    <!-- Skripty -->
+    <script src="app.js"></script>
+    <script src="register.js"></script>
+  </body>
+</html>

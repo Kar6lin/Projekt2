@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix klon - Úvod</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Font Awesome pro ikony -->
+    <script
+      src="https://kit.fontawesome.com/af21f356a0.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Hlavička -->
+    <header class="header">
+      <a href="index.html" class="logo" aria-label="Netflix – úvodní strana">
+        <img src="img/netflix-logo.png" alt="Netflix logo" />
+      </a>
+      <nav>
+        <a href="register.html" class="btn">Registrace</a>
+      </nav>
+    </header>
+
+    <!-- Úvodní sekce -->
+    <section class="hero">
+      <h1>Neomezené sledování filmů, TV pořadů a dalšího obsahu</h1>
+      <h2>Už od 239 Kč. Zrušte kdykoli.</h2>
+      <p>
+        Jste připraveni se dívat? Pro vytvoření nebo obnovení členství zadejte
+        e-mail.
+      </p>
+
+      <form class="email-form">
+        <input type="email" placeholder="E-mailová adresa" required />
+        <button type="submit" class="btn">Začít</button>
+      </form>
+    </section>
+
+    <!-- Ukázka filmů -->
+    <section class="movies-preview">
+      <img src="img/avengers.jpg" alt="Avengers" />
+      <img src="img/bugs-life.jpeg" alt="A Bug's Life" />
+      <img src="img/thor.jpeg" alt="Thor" />
+      <a class="btn" href="movies.html">Najít další filmy</a>
+    </section>
+
+    <!-- Patička -->
+    <footer class="footer">
+      <div class="footer-columns">
+        <ul>
+          <li><a href="#">Často kladené dotazy</a></li>
+          <li><a href="#">Vztahy s investory</a></li>
+          <li><a href="#">Jak se dívat</a></li>
+          <li><a href="#">Podnikové informace</a></li>
+          <li><a href="#">Právní oznámení</a></li>
+        </ul>
+
+        <ul>
+          <li><a href="#">Centrum zákaznické podpory</a></li>
+          <li><a href="#">Kariéra</a></li>
+          <li><a href="#">Podmínky používání</a></li>
+          <li><a href="#">Kontaktujte nás</a></li>
+          <li><a href="#">Uvádí jedině Netflix</a></li>
+        </ul>
+
+        <ul>
+          <li><a href="#">Účet</a></li>
+          <li><a href="#">Uplatněte dárkové poukazy</a></li>
+          <li><a href="#">Soukromí</a></li>
+          <li><a href="#">Test rychlosti</a></li>
+          <li><a href="#">Reklamy</a></li>
+        </ul>
+
+        <ul>
+          <li><a href="#">Pro média</a></li>
+          <li><a href="#">Koupit dárkové poukazy</a></li>
+          <li><a href="#">Nastavení souborů cookie</a></li>
+          <li><a href="#">Právní záruka</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Tlačítko nahoru -->
+    <button id="scrollTopBtn" title="Nahoru">
+      <i class="fa-regular fa-circle-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+  </body>
+</html>

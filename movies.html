@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix klon - Filmy</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Font Awesome -->
+    <script
+      src="https://kit.fontawesome.com/af21f356a0.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body class="bg-register">
+    <header class="header">
+      <a href="index.html" class="logo" aria-label="Netflix úvodní strana">
+        <img src="img/netflix-logo.png" alt="Netflix logo" />
+      </a>
+      <nav>
+        <a href="index.html" class="btn">Úvodní strana</a>
+      </nav>
+    </header>
+
+    <!-- Výběr filmů -->
+    <section class="movies">
+      <select id="searchSelect">
+        <option value="" selected disabled hidden>Vyber téma</option>
+        <option value="girl">Girl</option>
+        <option value="boy">Boy</option>
+        <option value="love">Love</option>
+        <option value="avengers">Avengers</option>
+        <option value="woman">Woman</option>
+        <option value="man">Man</option>
+      </select>
+    </section>
+
+    <!-- Výsledky z API -->
+    <section id="moviesContainer" class="movies-container"></section>
+
+    <!-- Tlačítko nahoru -->
+    <button id="scrollTopBtn" title="Nahoru">
+      <i class="fa-regular fa-circle-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+    <script src="movies.js"></script>
+  </body>
+</html>
